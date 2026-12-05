@@ -1,0 +1,50 @@
+Skid top Z = 0.200 m, centre = (0.000, 0.000), footprint 4.00 x 1.80 m
+removed previous part: Bridle_101_Pipe
+removed previous part: Separator_100_Assembly
+removed previous part: Separator_100_HeadEast
+removed previous part: Separator_100_HeadWest
+removed previous part: Separator_100_Manway
+removed previous part: Separator_100_NozzleGasOutlet
+removed previous part: Separator_100_NozzleInlet
+removed previous part: Separator_100_NozzleOilOutlet
+removed previous part: Separator_100_NozzleWaterDump
+removed previous part: Separator_100_SaddleEast
+removed previous part: Separator_100_SaddleWest
+removed previous part: Separator_100_Shell
+removed previous part: Separator_100_Weir
+removed previous part: Transmitter_101_Body
+removed previous part: Valve_100_Body
+removed previous part: Valve_101_Actuator
+removed previous part: Valve_101_Body
+built 16 new separator parts
+saved C:\Users\RAQUE\Documents\ITAI4371_Lab3\Lab3_Joya_Monica.blend
+exported C:\Users\RAQUE\Documents\ITAI4371_Lab3\Lab3_Joya_Monica.usda
+
+OBJECT INVENTORY  (name | dimensions m | scale)
+  Bridle_101_Pipe                  (0.06, 0.06, 1.0)      (1.0, 1.0, 1.0)
+  Camera_01_Main                   ('-', '-', '-')        (1.0, 1.0, 1.0)
+  Light_01_Area                    ('-', '-', '-')        (1.0, 1.0, 1.0)
+  Light_01_Sun                     ('-', '-', '-')        (1.0, 1.0, 1.0)
+  Pad_01_Gravel                    (30.0, 30.0, 0.0)      (1.0, 1.0, 1.0)
+  Panel_01_Enclosure               (0.3, 0.6, 0.8)        (1.0, 1.0, 1.0)
+  Panel_01_Post                    (0.08, 0.08, 0.6)      (1.0, 1.0, 1.0)
+  Separator_100_Assembly           ('-', '-', '-')        (1.0, 1.0, 1.0)
+  Separator_100_HeadEast           (0.457, 0.914, 0.914)  (1.0, 1.0, 1.0)
+  Separator_100_HeadWest           (0.457, 0.914, 0.914)  (1.0, 1.0, 1.0)
+  Separator_100_Manway             (0.457, 0.457, 0.12)   (1.0, 1.0, 1.0)
+  Separator_100_NozzleGasOutlet    (0.168, 0.168, 0.45)   (1.0, 1.0, 1.0)
+  Separator_100_NozzleInlet        (0.24, 0.168, 0.168)   (1.0, 1.0, 1.0)
+  Separator_100_NozzleOilOutlet    (0.06, 0.06, 0.25)     (1.0, 1.0, 1.0)
+  Separator_100_NozzleWaterDump    (0.06, 0.06, 0.25)     (1.0, 1.0, 1.0)
+  Separator_100_SaddleEast         (0.3, 1.0, 0.5)        (1.0, 1.0, 1.0)
+  Separator_100_SaddleWest         (0.3, 1.0, 0.5)        (1.0, 1.0, 1.0)
+  Separator_100_Shell              (3.048, 0.914, 0.914)  (1.0, 1.0, 1.0)
+  Separator_100_Weir               (0.03, 0.82, 0.55)     (1.0, 1.0, 1.0)
+  Skid_01_Base                     (4.0, 1.8, 0.2)        (1.0, 1.0, 1.0)
+  Transmitter_101_Body             (0.16, 0.16, 0.22)     (1.0, 1.0, 1.0)
+  Valve_100_Body                   (0.2, 0.2, 0.2)        (1.0, 1.0, 1.0)
+  Valve_101_Actuator               (0.11, 0.14, 0.11)     (1.0, 1.0, 1.0)
+  Valve_101_Body                   (0.14, 0.14, 0.14)     (1.0, 1.0, 1.0)
+
+mesh objects: 20
+objects whose scale is not 1,1,1: none
